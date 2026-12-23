@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="50%" stop-color="#11192c"/>
+      <stop offset="100%" stop-color="#1a1033"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background & Grid -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Ambient Orbs (Background) -->
+  <circle cx="220" cy="160" r="180" fill="url(#orb1)">
+    <animate attributeName="r" values="160;200;160" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="220;260;220" dur="10s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="150" r="190" fill="url(#orb2)">
+    <animate attributeName="r" values="190;150;190" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="980;940;980" dur="11s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Data Flow Lines (Background) -->
+  <g stroke="url(#accentGrad)" stroke-width="1.5" fill="none" opacity="0.35">
+    <path d="M 40 250 Q 300 200 600 250 T 1160 230" stroke-dasharray="10 8">
+      <animate attributeName="stroke-dashoffset" from="0" to="-36" dur="3s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 40 70 Q 350 110 650 65 T 1160 90" stroke-dasharray="8 10">
+      <animate attributeName="stroke-dashoffset" from="0" to="36" dur="4s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Floating Nodes (Background) -->
+  <g fill="#38bdf8" opacity="0.5">
+    <circle cx="130" cy="90" r="3">
+      <animate attributeName="cy" values="90;78;90" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1070" cy="230" r="3.5" fill="#c084fc">
+      <animate attributeName="cy" values="230;216;230" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="920" cy="70" r="2.5" fill="#818cf8">
+      <animate attributeName="cy" values="70;82;70" dur="3.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Foreground Text (Always on top, never occluded) -->
+  <g text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="600" y="138" font-size="40" font-weight="800" fill="#ffffff" letter-spacing="-0.5">
+      Awesome Enterprise Data &amp; AI Platform
+    </text>
+    <rect x="460" y="156" width="280" height="3" rx="1.5" fill="url(#accentGrad)"/>
+    <text x="600" y="192" font-size="18" font-weight="400" fill="#cbd5e1">
+      Curated Ecosystem of Lakehouse, MLOps, GenAI &amp; Enterprise BI Platforms
+    </text>
+    <text x="600" y="228" font-size="13" font-weight="600" fill="#94a3b8" letter-spacing="1.5">
+      SAAS PLATFORMS  •  OPEN-SOURCE PROJECTS  •  LAKEHOUSE  •  GOVERNANCE
+    </text>
+  </g>
+</svg>
