@@ -138,10 +138,16 @@ This repository tracks notable **SaaS/commercial platforms** and **open-source p
 
 ## ⭐ Star History
 
-<a href="https://star-history.com/#ishandutta2007/Awesome-Enterprise-Data-AI-Platform&Date">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-Data-AI-Platform&type=Date&theme=dark" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-Data-AI-Platform&type=Date" />
-   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-Data-AI-Platform&type=Date" />
- </picture>
-</a>
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-Data-AI-Platform&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Enterprise-Data-AI-Platform&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Enterprise Data & AI Platform**! 🙏
+
+If you found this curated list helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new platforms or open-source projects
+- 📢 **Sharing** it with your data engineering, MLOps, and AI teams
+- ☕ **Buying a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
