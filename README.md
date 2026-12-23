@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Oracle Connected Intelligence (OCI Data & AI Platform)](https://oracle.com)**  
-
-  Unified enterprise data and AI suite combining Autonomous Data Warehouse, OCI Data Science, OCI Generative AI, GoldenGate real-time integration, and Oracle Analytics Cloud.
-
-
-
-- **[Databricks Data Intelligence Platform](https://databricks.com)**  
-
-  Cloud-native unified data and AI platform built on Delta Lake, Apache Spark, Photon compute, Unity Catalog governance, Mosaic AI model lifecycle, and AI/BI Genie.
-
-
-
-- **[Snowflake AI Data Cloud](https://snowflake.com)**  
-
-  Enterprise cloud data platform offering elastic multi-cluster compute, Snowpark Python/Java pipelines, Cortex AI/LLM services, Apache Iceberg tables, and cross-cloud data sharing.
-
-
-
-- **[Palantir Foundry & AIP](https://palantir.com)**  
-
-  Enterprise data operating system and AI platform linking multi-source data pipelines, semantic Ontologies, operational workflows, and governed LLM agents.
-
-
-
-- **[Dataiku](https://dataiku.com)**  
-
-  Collaborative Everyday AI platform enabling data scientists and business analysts to build visual and code-based data preparation flows, AutoML models, and LLM Mesh applications.
-
-
-
-- **[C3 AI Platform](https://c3.ai)**  
-
-  Model-driven enterprise AI application development suite providing unified data integration, feature stores, predictive analytics, and pre-built industry AI applications.
-
-
-
-- **[Alteryx AI Platform for Enterprise Analytics](https://alteryx.com)**  
-
-  Self-service data analytics and automation platform renowned for drag-and-drop data blending, spatial analytics, predictive modeling, and automated reporting workflows.
-
-
-
-- **[IBM watsonx (`watsonx.ai`, `watsonx.data`, `watsonx.governance`)](https://ibm.com)**  
-
-  Enterprise AI and data platform uniting an open lakehouse architecture, foundation model studio, prompt/agent tooling, and end-to-end AI risk and compliance governance.
-
-
-
-- **[Google Cloud Vertex AI & BigQuery](https://google.com)**  
-
-  Unified enterprise AI and serverless data warehouse ecosystem offering end-to-end ML training, Model Garden, Agent Builder, Feature Store, and petabyte-scale BigQuery analytics.
-
-
-
-- **[Microsoft Fabric](https://microsoft.com)**  
-
-  All-in-one SaaS analytics and AI platform consolidating OneLake storage, Synapse Data Engineering/Science, Real-Time Intelligence, Data Factory, and Power BI.
+| Platform | Description | Pricing | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Oracle Connected Intelligence (OCI Data & AI Platform)](https://oracle.com)** | Unified enterprise data and AI suite combining Autonomous Data Warehouse, OCI Data Science, OCI Generative AI, GoldenGate real-time integration, and Oracle Analytics Cloud. | Starts at ~$0.32/OCPU/hr (OCI Data Science) & ~$1.34/OCPU/hr (ADW) | **Always Free:** 2 Autonomous DB instances (20 GB storage, 1 OCPU each); **30-day Free Trial:** $300 credit (up to 4,700 OCI Data Science hours) |
+| **[Databricks Data Intelligence Platform](https://databricks.com)** | Cloud-native unified data and AI platform built on Delta Lake, Apache Spark, Photon compute, Unity Catalog governance, Mosaic AI model lifecycle, and AI/BI Genie. | Starts at $0.15/DBU (Jobs) & $0.22/DBU (SQL) | **Free Edition (Forever):** Serverless only, 1 SQL warehouse (2X-Small), 5 concurrent job tasks, 3 apps; **Free Trial:** 14–30 days with $400 credits |
+| **[Snowflake AI Data Cloud](https://snowflake.com)** | Enterprise cloud data platform offering elastic multi-cluster compute, Snowpark Python/Java pipelines, Cortex AI/LLM services, Apache Iceberg tables, and cross-cloud data sharing. | Starts at $2.00/credit (Standard Edition; X-Small = 1 credit/hr) | **Free Trial Only:** 30 days with $400 usage credits (no credit card required for standard features) |
+| **[Palantir Foundry & AIP](https://palantir.com)** | Enterprise data operating system and AI platform linking multi-source data pipelines, semantic Ontologies, operational workflows, and governed LLM agents. | Enterprise contracts start at ~$250,000–$500,000+/yr | **AIP Developer Tier (Forever):** Free with hard-coded compute, storage, and API caps (no overage charges) |
+| **[Dataiku](https://dataiku.com)** | Collaborative Everyday AI platform enabling data scientists and business analysts to build visual and code-based data preparation flows, AutoML models, and LLM Mesh applications. | Enterprise custom quote (typically $4,000+/user/yr) | **Free Edition (Forever):** Self-hosted, up to 3 users, local compute only; **Cloud Trial:** 14 days, up to 5 users, 4 CPUs / 32 GiB RAM |
+| **[C3 AI Platform](https://c3.ai)** | Model-driven enterprise AI application development suite providing unified data integration, feature stores, predictive analytics, and pre-built industry AI applications. | Starts at $1,000/mo (C3 Code, 1,000 credits); Enterprise pilots ~$250,000 | **No Free Tier or Self-Serve Trial:** Requires enterprise sales demo / paid pilot |
+| **[Alteryx AI Platform for Enterprise Analytics](https://alteryx.com)** | Self-service data analytics and automation platform renowned for drag-and-drop data blending, spatial analytics, predictive modeling, and automated reporting workflows. | Starts at $250/user/mo billed annually ($3,000/user/yr, Starter, 1–10 users) | **Free Trial Only:** 30 days (Alteryx One: Designer Cloud + Desktop, up to 10 invited users) |
+| **[IBM watsonx (`watsonx.ai`, `watsonx.data`, `watsonx.governance`)](https://ibm.com)** | Enterprise AI and data platform uniting an open lakehouse architecture, foundation model studio, prompt/agent tooling, and end-to-end AI risk and compliance governance. | Pay-as-you-go starts at ~$0.50–$1.50/CUH (watsonx.ai) & ~$0.25/RU (watsonx.data) | **Free / Lite Plan:** watsonx.ai: 300k tokens/mo, 20 CUH/mo, 100 docs/mo, 1 user; watsonx.data: 500 RUs (30-day active window) |
+| **[Google Cloud Vertex AI & BigQuery](https://google.com)** | Unified enterprise AI and serverless data warehouse ecosystem offering end-to-end ML training, Model Garden, Agent Builder, Feature Store, and petabyte-scale BigQuery analytics. | BigQuery: $6.25/TiB queried (on-demand); Vertex AI: ~$0.10+/node-hr | **Always Free (BigQuery):** 1 TiB/mo query processing, 10 GiB/mo storage; **Free Trial:** $300 credits for 90 days |
+| **[Microsoft Fabric](https://microsoft.com)** | All-in-one SaaS analytics and AI platform consolidating OneLake storage, Synapse Data Engineering/Science, Real-Time Intelligence, Data Factory, and Power BI. | Starts at ~$0.36/hr (~$263/mo) for F2 SKU (2 CUs, pausable) | **Free Trial Only:** 60 days with F64-equivalent capacity, 1 TB OneLake storage (Copilot & Private Link excluded) |
 
 
 
